@@ -45,7 +45,7 @@ Please note that this list may be expanded upon in future. 
 - Exandria Unlimited: Kymal
 - Exandria Unlimited: Calamity
 - Exandria Unlimited: Divergence
-- Shattered Legends (ongoing)
+- Shattered Legends
 - Tale Gate (+ The Night Cap) (ongoing)
 - Talks Machina - as listed [here](https://criticalrole.fandom.com/wiki/List_of_episodes).
 - The Re-Slayer’s Take Season 1
